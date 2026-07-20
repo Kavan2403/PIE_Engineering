@@ -25,13 +25,17 @@ npm run build
 Pushes to `main` automatically build and publish a static export through
 `.github/workflows/deploy-pages.yml`.
 
-Live URL: <https://Kavan2403.github.io/PIE_Engineering/>
+Live URL: <https://piegroup.in/>
 
 To produce the same GitHub Pages build locally:
 
 ```bash
 GITHUB_PAGES=true \
-NEXT_PUBLIC_BASE_PATH=/PIE_Engineering \
-NEXT_PUBLIC_SITE_URL=https://Kavan2403.github.io/PIE_Engineering \
+NEXT_PUBLIC_BASE_PATH='' \
+NEXT_PUBLIC_SITE_URL=https://piegroup.in \
 npm run build:github
+
+NEXT_PUBLIC_BASE_PATH='' \
+NEXT_PUBLIC_SITE_URL=https://piegroup.in \
+npm run verify:github
 ```
