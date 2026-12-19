@@ -1281,6 +1281,12 @@ img {
   justify-self: end;
 }
 
+.footer-credit {
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-brand img {
   width: 36px;
   height: 36px;

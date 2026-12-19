@@ -485,7 +485,10 @@ export default function Home() {
           <span><strong>PIE</strong><small>Engineering &amp; Services</small></span>
         </a>
         <p>Serve to nation · Engineered for certainty</p>
-        <p>© {new Date().getFullYear()} PIE Engineering &amp; Services</p>
+        <p>
+          © {new Date().getFullYear()} PIE Engineering &amp; Services · Website by{" "}
+          <a className="footer-credit" href="https://aimgrowth.in/" target="_blank" rel="noopener">AIM Growth</a>
+        </p>
       </footer>
     </>
   );
